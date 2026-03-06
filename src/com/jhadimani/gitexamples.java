@@ -7,4 +7,11 @@ public class gitexamples {
 
 	}
 
+	public void example() {
+		System.out.println("This is an example of git commands");
+	}
+	
+	public void example2() {
+		System.out.println("This is an example of git commands");
+	}
 }
